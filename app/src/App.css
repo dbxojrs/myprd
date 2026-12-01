@@ -5896,3 +5896,5 @@ button { min-height: 36px; }
 .ms-cz-ingot.run { animation: ms-cz-glint 1.2s ease-in-out infinite alternate; }
 @keyframes ms-cz-glint { from { opacity: 0.75; } to { opacity: 1; } }
 @media (prefers-reduced-motion: reduce) { .ms-cz-ingot.run { animation: none; } }
+.ms-cz-defect { fill: var(--bad); }
+.ms-cz-swirl { fill: none; stroke: var(--bad); stroke-width: 1.6; }

@@ -12,7 +12,7 @@ export { PLANNED_CASES }
 
 // 공정 분류(필터용)
 export const FIELD_PROCESSES = {
-  FAB: ['Photolithography', 'Etching', 'CVD', 'PVD', 'Thermal Oxidation', 'Ion Implantation', 'CMP', 'Cleaning', 'Metrology'],
+  FAB: ['Crystal Growth', 'Photolithography', 'Etching', 'CVD', 'PVD', 'Thermal Oxidation', 'Ion Implantation', 'CMP', 'Cleaning', 'Metrology'],
   PKG: ['Wafer Back Grinding', 'Wafer Dicing', 'Die Attach', 'Wire Bonding', 'Flip Chip Bonding', 'Molding', 'Singulation', 'Final Test', 'Reliability Test'],
 }
 export const DIFFICULTIES = ['초급', '중급', '고급']

@@ -208,6 +208,7 @@ export const MOVIE_STAGE_SCENES = {
   etch: { default: 'dry' },
   photo: { default: 'expose' },
   cmp: { default: 'damascene', 1: 'why', 5: 'after', 6: 'after' }, // 다마신·디싱 장면 → (조치·검증) CMP 후 세정
+  'wafer-make': { default: 'ingot', 6: 'polish' }, // 잉곳 성장 장면 → (검증) 자르고 연마한 웨이퍼
 }
 function processMovie(process, stage, processMovies = {}) {
   const movie = processMovies[process]

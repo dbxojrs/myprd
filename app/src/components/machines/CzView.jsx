@@ -61,8 +61,8 @@ export default function CzView({ values, running, findings, stage = null }) {
         <g>
           <rect x="166" y="20" width="68" height="74" rx="3" className="il-tool" />
           <circle cx="200" cy="58" r="24" className="il-wafer" />
-          {vacancy && [[192, 50], [206, 54], [198, 64], [188, 60], [210, 66], [200, 46]].map(([x, y]) => <circle key={`${x}${y}`} cx={x} cy={y} r="1.6" className="ms-dirt" />)}
-          {swirl && <path d="M184 58 q8 -14 16 0 t16 0" className="ms-et-trench-bad" />}
+          {vacancy && [[192, 50], [206, 54], [198, 64], [188, 60], [210, 66], [200, 46]].map(([x, y]) => <circle key={`${x}${y}`} cx={x} cy={y} r="1.8" className="ms-cz-defect" />)}
+          {swirl && <path d="M184 58 q8 -14 16 0 t16 0" className="ms-cz-swirl" />}
           <Label x={200} y={30}>잉곳 단면</Label>
           <Label x={200} y={90}>{vacancy ? '빈자리형 결함' : swirl ? 'A-스월 결함' : '결함 적음'}</Label>
         </g>
